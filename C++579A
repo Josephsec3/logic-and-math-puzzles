@@ -1,0 +1,19 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main(){
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int x; cin >> x;
+    int sum=0, curr=1, amount=1;
+    while (sum+curr != x){
+      curr*=2;
+      if (sum+curr>x){
+        sum+=curr/2;
+        curr=1;
+        amount+=1;
+      }
+    }
+    cout << amount;
+}
